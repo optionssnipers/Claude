@@ -1,0 +1,47 @@
+OPTIONS SNIPERS UNIVERSITY
+Daily Market News | MON NOV 30, 2026
+
+Hi {{contact.first_name}},
+
+Stock futures rise after the S&P 500's best week since April 2025.
+
+THE NEWS
+Stock futures were higher before the open today, per Yahoo Finance and MT Newswires.
+S&P 500 futures were up about 0.6% and Nasdaq futures about 1.1% to 1.2%, per the same reports.
+That follows Friday's half-day session, when the S&P 500 rose 1.60%, the Nasdaq rose 2.31% and the Dow rose 1.18%, per Yahoo Finance and CNBC via Liputan6.
+The S&P 500 finished its best week since April 2025, per Yahoo Finance and Bloomberg.
+Futures are an early signal, not the open.
+
+THE NUMBERS
+DOW FRI +1.18%
+S&P 500 FRI +1.60%
+NASDAQ FRI +2.31%
+
+HOW TO MAKE MONEY TODAY
+- Watch the calendar. Nvidia CEO Jensen Huang is set to face Congress this week, with a Senate hearing on Thursday, per Benzinga and Yahoo Finance. Headlines from those hearings may move AI stocks.
+- Watch Friday at 8:30 AM ET. The November jobs report is the last major input before the Fed's December meeting, per Morningstar and Benzinga. Rate hopes can move fast on that number.
+
+QUICK QUESTION
+Do futures mean stocks will rise today?
+No. Futures trade before the market opens, so they show early mood, not the result. They can reverse by the bell, per Yahoo Finance.
+
+WASI'S WISDOM
+Sniper, here is how I see it. Futures are pointing up after the S&P 500's best week since April 2025, per Yahoo Finance and Bloomberg. But a bounce is not a trend. The same week started with an AI sell-off, per Yahoo Finance. Rates matter here. Traders see a December Fed hike as very likely, per Benzinga, and higher rates can pressure tech first. That is why Friday's jobs number may matter more than a green premarket. I do not chase the first candle. I wait for the data, then I watch the reaction. Emotions run the tape after a big week. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.
+Wasi Akin
+
+JOIN THE COMMUNITY
+Join our community and learn how to profit from the news. Book a call to get started.
+2,000+ students have learned with us. On the call, we show you your next step.
+Book a call: https://www.optionssnipersuniversity.com/book-call-now
+
+P.S. Not sure where to start? We will point you to your next step. Book your call here: https://www.optionssnipersuniversity.com/book-call-now
+
+Instagram: https://www.instagram.com/optionssnipersuniversity
+YouTube: https://www.youtube.com/channel/UCYdhQjWVViYLeouiSkUQpXQ
+
+Where we got this: Yahoo Finance, MT Newswires, Benzinga, Morningstar and CNBC (via Liputan6).
+This is for learning only. It is not money advice. Trading options is risky and you can lose money.
+
+OPTIONS SNIPERS UNIVERSITY | @optionssnipersuniversity
+{{location.name}} · {{location.full_address}}
+You get this email because you signed up for our training. Unsubscribe: {{unsubscribe_link}}

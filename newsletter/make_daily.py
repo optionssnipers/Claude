@@ -4,7 +4,7 @@
 Needs: npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono in /tmp/sc (done below if missing).
 Repo path: /home/claude/wall-street-awards. DATE_TAG below must be today's YYYY-MM-DD."""
 import os,subprocess
-DATE_TAG='2026-11-27'
+DATE_TAG='2026-11-30'
 if not os.path.exists('/tmp/sc/node_modules/@fontsource'):
     os.makedirs('/tmp/sc',exist_ok=True)
     subprocess.run('cd /tmp/sc && npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono >/dev/null 2>&1',shell=True)
@@ -22,22 +22,22 @@ def f(fam,path,w):
     b=base64.b64encode(open(d+path,'rb').read()).decode()
     return f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2');}}"
 fonts='<style>'+f('Archivo Black','archivo-black/files/archivo-black-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-700-normal.woff2',700)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2',400)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2',700)+'</style>'
-v={'SUBJ':'Stocks reopen for a half day','PRE':'Short session today. Stocks close at 1:00 PM ET.','DATE':'FRI NOV 27, 2026','ALT':'Stocks reopen for a half day',
-'HEADLINE':f'Stocks {G}reopen for a half day</span> as tech tries to rebound.',
-'NEWS':'U.S. stocks reopen today after the Thanksgiving break for a short session that ends at 1:00 PM ET, per TipRanks and Oninvest. Futures pointed higher before the open, led by tech, per TipRanks. Wednesday was split. The Dow closed up 0.3%, while the S&P 500 fell 0.3% and the Nasdaq Composite fell 0.6%, per Zacks and Oninvest. A proposal for new tariffs on 14 economies hit AI stocks, per Zacks and Oninvest.',
-'T1':('DOW WED','+0.3%',GREEN),'T2':('S&amp;P 500 WED','-0.3%',RED),'T3':('NASDAQ WED','-0.6%',RED),
-'NUMNOTE':'Wednesday closing figures, per Zacks and Oninvest. Markets were closed Thursday.',
-'BUL':['Watch the clock. Stocks trade 9:30 AM to 1:00 PM ET today, per TipRanks and Oninvest. Thin volume can make moves jumpy.','Study the AI names. Nvidia, Micron and Oracle each fell roughly 4% to 5% on Wednesday after the tariff headlines, per Zacks and Oninvest. Watch whether they bounce or fade.'],
-'QA':[('Why is today a short day?','Stocks close early at 1:00 PM ET the day after Thanksgiving, per TipRanks. Fewer traders are around, so volume is light.')],
-'MIDBTN':'BOOK A CALL','NOTE':'Sniper, today is a half day. Trading runs 9:30 AM to 1:00 PM ET, per TipRanks and Oninvest. Thin volume can make price jump on small orders. Wednesday showed a split tape. The Dow closed higher while the Nasdaq fell, per Zacks and Oninvest. That tells me money is picking spots, not buying everything. I do not chase a gap in a short session. I wait for the data, then I watch the reaction. Emotions run the tape. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
-'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'TipRanks, Zacks and Oninvest'}
+v={'SUBJ':'Stock futures rise after the best week since April 2025','PRE':'Tech rebound, Huang testimony and the jobs report headline the week.','DATE':'MON NOV 30, 2026','ALT':'Stock futures rise after the best week since April 2025',
+'HEADLINE':f'Stock futures {G}rise</span> after the S&amp;P 500\'s best week since April 2025.',
+'NEWS':'Stock futures were higher before the open today, per Yahoo Finance and MT Newswires. S&P 500 futures were up about 0.6% and Nasdaq futures about 1.1% to 1.2%, per the same reports. That follows Friday\'s half-day session, when the S&P 500 rose 1.60%, the Nasdaq rose 2.31% and the Dow rose 1.18%, per Yahoo Finance and CNBC via Liputan6. The S&P 500 finished its best week since April 2025, per Yahoo Finance and Bloomberg. Futures are an early signal, not the open.',
+'T1':('DOW FRI','+1.18%',GREEN),'T2':('S&amp;P 500 FRI','+1.60%',GREEN),'T3':('NASDAQ FRI','+2.31%',GREEN),
+'NUMNOTE':'Friday closing figures, per Yahoo Finance and CNBC (via Liputan6). Futures moves are premarket and can change by the bell.',
+'BUL':['Watch the calendar. Nvidia CEO Jensen Huang is set to face Congress this week, with a Senate hearing on Thursday, per Benzinga and Yahoo Finance. Headlines from those hearings may move AI stocks.','Watch Friday at 8:30 AM ET. The November jobs report is the last major input before the Fed\'s December meeting, per Morningstar and Benzinga. Rate hopes can move fast on that number.'],
+'QA':[('Do futures mean stocks will rise today?','No. Futures trade before the market opens, so they show early mood, not the result. They can reverse by the bell, per Yahoo Finance.')],
+'MIDBTN':'BOOK A CALL','NOTE':'Sniper, here is how I see it. Futures are pointing up after the S&P 500\'s best week since April 2025, per Yahoo Finance and Bloomberg. But a bounce is not a trend. The same week started with an AI sell-off, per Yahoo Finance. Rates matter here. Traders see a December Fed hike as very likely, per Benzinga, and higher rates can pressure tech first. That is why Friday\'s jobs number may matter more than a green premarket. I do not chase the first candle. I wait for the data, then I watch the reaction. Emotions run the tape after a big week. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
+'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'Yahoo Finance, MT Newswires, Benzinga, Morningstar and CNBC (via Liputan6)'}
 logo='https://raw.githubusercontent.com/optionssnipers/wall-street-awards/main/newsletter/osu-logo.png'
 open(f'/mnt/user-data/outputs/newsletter-{DATE_TAG}.html','w').write(page(v,logo,'',fonts='',ICON=''))
 open('/tmp/nl/render.html','w').write(page(v,'/home/claude/wall-street-awards/newsletter/osu-logo.png','',fonts=fonts,ICON=''))
 t=open('/home/claude/wall-street-awards/newsletter/email-plain-text.txt').read()
-rep={'[[DATE]]':v['DATE'],'[[HEADLINE]]':'Stocks reopen for a half day as tech tries to rebound.',
+rep={'[[DATE]]':v['DATE'],'[[HEADLINE]]':re.sub('<[^>]+>','',v['HEADLINE']).replace('&amp;','&'),
 '[[One sentence per line.]]':v['NEWS'].replace('. ','.\n'),
-'[[T1_NAME]] [[T1_MOVE]]':'DOW WED +0.3%','[[T2_NAME]] [[T2_MOVE]]':'S&P 500 WED -0.3%','[[T3_NAME]] [[T3_MOVE]]':'NASDAQ WED -0.6%',
+'[[T1_NAME]] [[T1_MOVE]]':'DOW FRI +1.18%','[[T2_NAME]] [[T2_MOVE]]':'S&P 500 FRI +1.60%','[[T3_NAME]] [[T3_MOVE]]':'NASDAQ FRI +2.31%',
 '[[MONEY_IDEA_1: level or event to watch, with a number]]':v['BUL'][0],'[[MONEY_IDEA_2: how a trader plays it]]':v['BUL'][1],
 '[[Q1]]':v['QA'][0][0],'[[A1]]':v['QA'][0][1],'[[WASI NOTE]] Hit reply and tell me what you are watching.':v['NOTE'],
 '[[BOOKING_LINK]]':v['CTAURL'],'[[SOURCES]]':v['SRC']}
