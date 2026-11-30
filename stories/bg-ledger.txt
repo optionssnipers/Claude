@@ -39,3 +39,4 @@
 2026-11-28-pm|style=3|pal=1|el=bank|side=L|seed=40530183|hue=160|flip=true|engine
 2026-11-29-am|style=2|pal=7|el=tanker|side=R|seed=40530177|hue=60|flip=true|engine
 2026-11-29-pm|style=1|pal=5|el=dollar|side=R|seed=40530178|hue=160|flip=true|engine
+2026-11-30-am|style=6|pal=7|el=bars|side=L|seed=40530194|hue=0|flip=true|engine
