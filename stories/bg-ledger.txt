@@ -43,3 +43,4 @@
 2026-11-30-close|style=5|pal=3|el=chip|side=R|seed=40530182|hue=325|flip=false|engine
 2026-11-30-pm|style=4|pal=5|el=car|side=L|seed=40530180|hue=215|flip=true|engine
 2026-11-30-pm2|style=0|pal=4|el=bars|side=R|seed=40530181|hue=40|flip=false|engine
+2026-12-01-am|style=2|pal=3|el=oil|side=L|seed=40530321|hue=20|flip=true|engine
