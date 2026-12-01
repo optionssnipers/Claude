@@ -1,0 +1,48 @@
+OPTIONS SNIPERS UNIVERSITY
+Daily Market News | TUE DEC 1, 2026
+
+Hi {{contact.first_name}},
+
+Stock futures edge higher as Nvidia's Huang heads to Washington.
+
+THE NEWS
+Stock futures were slightly higher before the open today, per Yahoo Finance and TipRanks.
+S&P 500 futures were up about 0.3%, per both reports.
+Dow futures were up about 0.1% to 0.2%, per TipRanks and Yahoo Finance.
+That follows Monday, when the Nasdaq rose about 1.5% and the S&P 500 rose about 0.6%, per Yahoo Finance.
+Yahoo Finance said the S&P 500 and Nasdaq posted their worst November since 2008.
+Futures are an early signal, not the open.
+
+THE NUMBERS
+DOW MON +0.10%
+S&P 500 MON +0.6%
+NASDAQ MON +1.5%
+
+HOW TO MAKE MONEY TODAY
+- Watch today's data. ISM manufacturing and JOLTS job openings are due this morning, per Yahoo Finance. Nvidia CEO Jensen Huang is set for a closed-door House hearing today and a public hearing Thursday, per Yahoo Finance.
+- Watch Friday's jobs report. Markets priced a high chance of a Fed rate hike on December 9, per Bloomberg via TipRanks. Strong data can move rate bets fast.
+
+QUICK QUESTION
+Do futures mean stocks will rise today?
+No. Futures trade before the market opens, so they show early mood, not the result. They can reverse by the bell, per Yahoo Finance.
+
+WASI'S WISDOM
+Sniper, here is how I see it. Futures are edging up after a strong Monday for tech, per Yahoo Finance. But the month before it was rough. Yahoo Finance said the S&P 500 and Nasdaq had their worst November since 2008. One green day does not erase that. Today the tape has two catalysts. ISM and JOLTS data can shift rate bets. Huang's Washington visit can move AI names on headlines. Markets priced a high chance of a Fed hike on December 9, per Bloomberg via TipRanks, and rates can pressure growth stocks. I do not chase a bounce. I wait for the data, then I watch the reaction. Emotions run the tape after a bad month. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.
+Wasi Akin
+
+JOIN THE COMMUNITY
+Join our community and learn how to profit from the news. Book a call to get started.
+2,000+ students have learned with us. On the call, we show you your next step.
+Book a call: https://www.optionssnipersuniversity.com/book-call-now
+
+P.S. Not sure where to start? We will point you to your next step. Book your call here: https://www.optionssnipersuniversity.com/book-call-now
+
+Instagram: https://www.instagram.com/optionssnipersuniversity
+YouTube: https://www.youtube.com/channel/UCYdhQjWVViYLeouiSkUQpXQ
+
+Where we got this: Yahoo Finance, TipRanks (citing Bloomberg) and Seeking Alpha.
+This is for learning only. It is not money advice. Trading options is risky and you can lose money.
+
+OPTIONS SNIPERS UNIVERSITY | @optionssnipersuniversity
+{{location.name}} · {{location.full_address}}
+You get this email because you signed up for our training. Unsubscribe: {{unsubscribe_link}}
