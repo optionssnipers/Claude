@@ -45,3 +45,4 @@
 2026-11-30-pm2|style=0|pal=4|el=bars|side=R|seed=40530181|hue=40|flip=false|engine
 2026-12-01-am|style=2|pal=3|el=oil|side=L|seed=40530321|hue=20|flip=true|engine
 2026-12-01-pm|style=3|pal=0|el=racks|side=R|seed=40530322|hue=200|flip=false|engine
+2026-12-02-am|style=4|pal=3|el=vault|side=L|seed=40530323|hue=100|flip=true|bright=1.45|engine
