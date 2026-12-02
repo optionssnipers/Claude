@@ -1,0 +1,47 @@
+OPTIONS SNIPERS UNIVERSITY
+Daily Market News | WED DEC 2, 2026
+
+Hi {{contact.first_name}},
+
+Nasdaq futures slide about 1% as the AI rebound stalls.
+
+THE NEWS
+Nasdaq 100 futures were down about 1% early today, per Reuters and Yahoo Finance.
+S&P 500 futures were down about 0.3%, while Dow futures were slightly higher, per both.
+Nvidia fell about 2% or more premarket as lawmakers questioned CEO Jensen Huang on national security, per Reuters and Yahoo Finance.
+That follows Tuesday, when the Nasdaq rose about 1.3% and the S&P 500 rose about 0.8%, per Stocktwits and Sina Finance.
+Separately, Warren Buffett died Tuesday at age 96, Berkshire Hathaway said, per CNBC and Reuters.
+
+THE NUMBERS
+NASDAQ FUT -1.0%
+NVIDIA PRE -2%+
+DOW FUT +0.1%+
+
+HOW TO MAKE MONEY TODAY
+- Watch the jobs data. The ADP private payrolls report is due at 8:15 AM ET today, per MT Newswires. The November jobs report follows Friday, per Reuters.
+- Watch rates and Nvidia. The 10-year Treasury yield was above 5%, per Yahoo Finance and MT Newswires. Huang is due to testify in the Senate on Thursday, per Reuters and Yahoo Finance.
+
+QUICK QUESTION
+Could the Fed raise rates by more next week?
+Traders priced about a 10% chance of a half-point hike, per CME FedWatch as cited by Reuters and Yahoo Finance. Yahoo Finance said a quarter-point hike was still heavily favored. Odds can move fast.
+
+WASI'S WISDOM
+Sniper, the AI bounce is getting tested this morning. Nasdaq futures are down about 1% while Dow futures are slightly green, per Reuters and Yahoo Finance. That split can mean the pressure sits mostly in tech. Yields matter because a 10-year above 5% can shrink what traders pay for future growth. I will not guess the open. I wait for the jobs data, then I watch whether my level holds. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.
+Wasi Akin
+
+JOIN THE COMMUNITY
+Join our community and learn how to profit from the news. Book a call to get started.
+2,000+ students have learned with us. On the call, we show you your next step.
+Book a call: https://www.optionssnipersuniversity.com/book-call-now
+
+P.S. Not sure where to start? We will point you to your next step. Book your call here: https://www.optionssnipersuniversity.com/book-call-now
+
+Instagram: https://www.instagram.com/optionssnipersuniversity
+YouTube: https://www.youtube.com/channel/UCYdhQjWVViYLeouiSkUQpXQ
+
+Where we got this: Reuters, Yahoo Finance, MT Newswires, CNBC, Stocktwits and Sina Finance.
+This is for learning only. It is not money advice. Trading options is risky and you can lose money.
+
+OPTIONS SNIPERS UNIVERSITY | @optionssnipersuniversity
+{{location.name}} · {{location.full_address}}
+You get this email because you signed up for our training. Unsubscribe: {{unsubscribe_link}}
