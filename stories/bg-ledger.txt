@@ -50,3 +50,4 @@
 2026-12-02-pm|style=2|pal=5|el=racks|side=L|seed=40530324|hue=270|flip=true|bright=1.4|engine
 2026-12-03-am|style=1|pal=3|el=coin|side=R|seed=40530325|hue=300|flip=false|bright=1.6|engine
 2026-12-03-close|style=4|pal=1|el=bars|side=R|seed=40531506|hue=106|flip=true|bright=2.01|engine
+2026-12-03-pm|style=5|pal=4|el=dollar|side=L|seed=40531601|hue=165|flip=false|bright=2.5|engine
