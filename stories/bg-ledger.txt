@@ -48,3 +48,4 @@
 2026-12-02-am|style=4|pal=3|el=vault|side=L|seed=40530323|hue=100|flip=true|bright=1.45|engine
 2026-12-02-close|style=0|pal=7|el=chip|side=R|seed=40530326|hue=130|flip=false|engine
 2026-12-02-pm|style=2|pal=5|el=racks|side=L|seed=40530324|hue=270|flip=true|bright=1.4|engine
+2026-12-03-am|style=1|pal=3|el=coin|side=R|seed=40530325|hue=300|flip=false|bright=1.6|engine
