@@ -4,7 +4,7 @@
 Needs: npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono in /tmp/sc (done below if missing).
 Repo path: /home/claude/wall-street-awards. DATE_TAG below must be today's YYYY-MM-DD."""
 import os,subprocess
-DATE_TAG='2026-12-02'
+DATE_TAG='2026-12-03'
 if not os.path.exists('/tmp/sc/node_modules/@fontsource'):
     os.makedirs('/tmp/sc',exist_ok=True)
     subprocess.run('cd /tmp/sc && npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono >/dev/null 2>&1',shell=True)
@@ -22,22 +22,23 @@ def f(fam,path,w):
     b=base64.b64encode(open(d+path,'rb').read()).decode()
     return f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2');}}"
 fonts='<style>'+f('Archivo Black','archivo-black/files/archivo-black-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-700-normal.woff2',700)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2',400)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2',700)+'</style>'
-v={'SUBJ':'Nasdaq futures slide as AI rebound stalls','PRE':'Nvidia in focus, the 10-year yield above 5%, and jobs data on deck.','DATE':'WED DEC 2, 2026','ALT':'Nasdaq futures slide as the AI rebound stalls',
-'HEADLINE':f'Nasdaq futures {G}slide about 1%</span> as the AI rebound stalls.',
-'NEWS':'Nasdaq 100 futures were down about 1% early today, per Reuters and Yahoo Finance. S&amp;P 500 futures were down about 0.3%, while Dow futures were slightly higher, per both. Nvidia fell about 2% or more premarket as lawmakers questioned CEO Jensen Huang on national security, per Reuters and Yahoo Finance. That follows Tuesday, when the Nasdaq rose about 1.3% and the S&amp;P 500 rose about 0.8%, per Stocktwits and Sina Finance. Separately, Warren Buffett died Tuesday at age 96, Berkshire Hathaway said, per CNBC and Reuters.',
-'T1':('NASDAQ FUT','-1.0%',RED),'T2':('NVIDIA PRE','-2%+',RED),'T3':('DOW FUT','+0.1%+',GREEN),
-'NUMNOTE':'Early premarket moves, per Reuters and Yahoo Finance. Nvidia was down 2% (Yahoo Finance) to 2.4% (Reuters). Dow futures were up 0.1% (Yahoo Finance) to 0.25% (Reuters). These can change by the bell.',
-'BUL':['Watch the jobs data. The ADP private payrolls report is due at 8:15 AM ET today, per MT Newswires. The November jobs report follows Friday, per Reuters.','Watch rates and Nvidia. The 10-year Treasury yield was above 5%, per Yahoo Finance and MT Newswires. Huang is due to testify in the Senate on Thursday, per Reuters and Yahoo Finance.'],
-'QA':[('Could the Fed raise rates by more next week?','Traders priced about a 10% chance of a half-point hike, per CME FedWatch as cited by Reuters and Yahoo Finance. Yahoo Finance said a quarter-point hike was still heavily favored. Odds can move fast.')],
-'MIDBTN':'BOOK A CALL','NOTE':'Sniper, the AI bounce is getting tested this morning. Nasdaq futures are down about 1% while Dow futures are slightly green, per Reuters and Yahoo Finance. That split can mean the pressure sits mostly in tech. Yields matter because a 10-year above 5% can shrink what traders pay for future growth. I will not guess the open. I wait for the jobs data, then I watch whether my level holds. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
-'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'Reuters, Yahoo Finance, MT Newswires, CNBC, Stocktwits and Sina Finance'}
+v={'SUBJ':'Salesforce sinks as futures slip','PRE':'Snowflake jumps, Huang heads to the Senate, and jobs data is on deck.','DATE':'THU DEC 3, 2026','ALT':'Salesforce sinks about 10% as futures slip',
+'HEADLINE':f'Salesforce {G}sinks about 10%</span> early as stock futures slip.',
+'NEWS':'Salesforce was down about 10% premarket early today, per Reuters and Benzinga. Its fourth-quarter revenue forecast came in below estimates, per both. Snowflake was up about 8% after its own report, per Reuters and Benzinga. Dow futures were down about 0.5%, per Reuters and TipRanks, and S&amp;P 500 futures were also lower. Nvidia slipped premarket ahead of CEO Jensen Huang\'s Senate testimony, per Reuters and TECHi. On Wednesday, the Dow rose about 0.6% while the Nasdaq fell about 0.5%, per Benzinga and Finwire.',
+'T1':('SALESFORCE PRE','-10%',RED),'T2':('SNOWFLAKE PRE','+8%',GREEN),'T3':('DOW FUT','-0.5%',RED),
+'NUMNOTE':'Early premarket readings, per Reuters, Benzinga and TipRanks. Near 7 AM ET, Webull quotes showed Salesforce down about 9% and Snowflake up about 6%. These can change by the bell.',
+'BUL':['Watch the data. Weekly jobless claims are due at 8:30 AM ET and ISM services at 10:00 AM ET, per TipRanks and Benzinga. The November jobs report follows Friday, with about 90,000 jobs expected, per StockTitan and Schwab.','Watch Nvidia at 10:00 AM ET. Huang is due before the Senate Banking Committee, per TECHi and Oninvest. Let the stock react before you judge the headlines.'],
+'QA':[('What are traders pricing for the Fed next week?','A quarter-point rate hike is largely priced in, per Reuters. TipRanks put the CME FedWatch odds at 91.5% for the December 8 to 9 meeting. The 10-year Treasury yield was above 5%, per TipRanks and Benzinga. Odds and yields can move fast.')],
+'MIDBTN':'BOOK A CALL','NOTE':'Sniper, Salesforce beat estimates last quarter and still sold off early today, per Benzinga. The tape tends to price what comes next, and the outlook came in light. Snowflake raised its outlook and caught a bid, per Investing.com. With the 10-year above 5%, traders may have less patience for a soft forecast. I read the guidance first, then I make my level prove itself after the open. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
+'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'Reuters, Benzinga, TipRanks, TECHi, Oninvest, Finwire, StockTitan, Schwab, Investing.com and Webull'}
 logo='https://raw.githubusercontent.com/optionssnipers/wall-street-awards/main/newsletter/osu-logo.png'
 open(f'/mnt/user-data/outputs/newsletter-{DATE_TAG}.html','w').write(page(v,logo,'',fonts='',ICON=''))
 open('/tmp/nl/render.html','w').write(page(v,'/home/claude/wall-street-awards/newsletter/osu-logo.png','',fonts=fonts,ICON=''))
 t=open('/home/claude/wall-street-awards/newsletter/email-plain-text.txt').read()
+t=t.replace('[[T3_NAME]] [[T3_MOVE]]','[[T3_NAME]] [[T3_MOVE]]\n'+v['NUMNOTE'])
 rep={'[[DATE]]':v['DATE'],'[[HEADLINE]]':re.sub('<[^>]+>','',v['HEADLINE']).replace('&amp;','&'),
 '[[One sentence per line.]]':v['NEWS'].replace('. ','.\n'),
-'[[T1_NAME]] [[T1_MOVE]]':'NASDAQ FUT -1.0%','[[T2_NAME]] [[T2_MOVE]]':'NVIDIA PRE -2%+','[[T3_NAME]] [[T3_MOVE]]':'DOW FUT +0.1%+',
+'[[T1_NAME]] [[T1_MOVE]]':'SALESFORCE PRE -10%','[[T2_NAME]] [[T2_MOVE]]':'SNOWFLAKE PRE +8%','[[T3_NAME]] [[T3_MOVE]]':'DOW FUT -0.5%',
 '[[MONEY_IDEA_1: level or event to watch, with a number]]':v['BUL'][0],'[[MONEY_IDEA_2: how a trader plays it]]':v['BUL'][1],
 '[[Q1]]':v['QA'][0][0],'[[A1]]':v['QA'][0][1],'[[WASI NOTE]] Hit reply and tell me what you are watching.':v['NOTE'],
 '[[BOOKING_LINK]]':v['CTAURL'],'[[SOURCES]]':v['SRC']}

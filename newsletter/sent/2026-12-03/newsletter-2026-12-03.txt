@@ -1,0 +1,49 @@
+OPTIONS SNIPERS UNIVERSITY
+Daily Market News | THU DEC 3, 2026
+
+Hi {{contact.first_name}},
+
+Salesforce sinks about 10% early as stock futures slip.
+
+THE NEWS
+Salesforce was down about 10% premarket early today, per Reuters and Benzinga.
+Its fourth-quarter revenue forecast came in below estimates, per both.
+Snowflake was up about 8% after its own report, per Reuters and Benzinga.
+Dow futures were down about 0.5%, per Reuters and TipRanks, and S&P 500 futures were also lower.
+Nvidia slipped premarket ahead of CEO Jensen Huang's Senate testimony, per Reuters and TECHi.
+On Wednesday, the Dow rose about 0.6% while the Nasdaq fell about 0.5%, per Benzinga and Finwire.
+
+THE NUMBERS
+SALESFORCE PRE -10%
+SNOWFLAKE PRE +8%
+DOW FUT -0.5%
+Early premarket readings, per Reuters, Benzinga and TipRanks. Near 7 AM ET, Webull quotes showed Salesforce down about 9% and Snowflake up about 6%. These can change by the bell.
+
+HOW TO MAKE MONEY TODAY
+- Watch the data. Weekly jobless claims are due at 8:30 AM ET and ISM services at 10:00 AM ET, per TipRanks and Benzinga. The November jobs report follows Friday, with about 90,000 jobs expected, per StockTitan and Schwab.
+- Watch Nvidia at 10:00 AM ET. Huang is due before the Senate Banking Committee, per TECHi and Oninvest. Let the stock react before you judge the headlines.
+
+QUICK QUESTION
+What are traders pricing for the Fed next week?
+A quarter-point rate hike is largely priced in, per Reuters. TipRanks put the CME FedWatch odds at 91.5% for the December 8 to 9 meeting. The 10-year Treasury yield was above 5%, per TipRanks and Benzinga. Odds and yields can move fast.
+
+WASI'S WISDOM
+Sniper, Salesforce beat estimates last quarter and still sold off early today, per Benzinga. The tape tends to price what comes next, and the outlook came in light. Snowflake raised its outlook and caught a bid, per Investing.com. With the 10-year above 5%, traders may have less patience for a soft forecast. I read the guidance first, then I make my level prove itself after the open. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.
+Wasi Akin
+
+JOIN THE COMMUNITY
+Join our community and learn how to profit from the news. Book a call to get started.
+2,000+ students have learned with us. On the call, we show you your next step.
+Book a call: https://www.optionssnipersuniversity.com/book-call-now
+
+P.S. Not sure where to start? We will point you to your next step. Book your call here: https://www.optionssnipersuniversity.com/book-call-now
+
+Instagram: https://www.instagram.com/optionssnipersuniversity
+YouTube: https://www.youtube.com/channel/UCYdhQjWVViYLeouiSkUQpXQ
+
+Where we got this: Reuters, Benzinga, TipRanks, TECHi, Oninvest, Finwire, StockTitan, Schwab, Investing.com and Webull.
+This is for learning only. It is not money advice. Trading options is risky and you can lose money.
+
+OPTIONS SNIPERS UNIVERSITY | @optionssnipersuniversity
+{{location.name}} · {{location.full_address}}
+You get this email because you signed up for our training. Unsubscribe: {{unsubscribe_link}}
