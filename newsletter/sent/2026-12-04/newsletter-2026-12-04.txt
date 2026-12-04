@@ -1,0 +1,49 @@
+OPTIONS SNIPERS UNIVERSITY
+Daily Market News | FRI DEC 4, 2026
+
+Hi {{contact.first_name}},
+
+OpenAI report hits AI stocks before jobs data.
+
+THE NEWS
+AI stocks slid premarket early today, per Yahoo Finance and 24/7 Wall St.
+The Wall Street Journal reported late Thursday that OpenAI's annualized revenue was about $50 billion at the end of November, per Yahoo Finance and TipRanks.
+That was nearly 20% below an internal fourth-quarter target, per the report.
+Nvidia was down more than 3%, per Yahoo Finance and 24/7 Wall St.
+Oracle was down more than 4%, per 24/7 Wall St and FinanceFeeds.
+Nasdaq 100 futures were down about 2%, per TipRanks and Yahoo Finance.
+
+THE NUMBERS
+NVIDIA PRE -3%+
+ORACLE PRE -4%+
+NASDAQ FUT -2%
+Early premarket readings, per Yahoo Finance, 24/7 Wall St, FinanceFeeds and TipRanks. Near 7 AM ET, Webull quotes showed Nvidia down about 4% and Oracle down about 7%. These can change by the bell.
+
+HOW TO MAKE MONEY TODAY
+- Watch the jobs report at 8:30 AM ET. Estimates run from about 86,000 to 90,000 new jobs, with unemployment seen at 4.1%, per TipRanks and Yahoo Finance. Judge the reaction, not just the headline number.
+- Watch Nvidia and Oracle after the 9:30 AM ET open. See whether the early lows hold or break before you judge the move. A premarket price can change fast.
+
+QUICK QUESTION
+Why is Oracle in the crosshairs?
+Oracle has a reported computing deal with OpenAI worth about $300 billion, per TechCrunch and 24/7 Wall St, both citing reporting on the deal. If traders doubt OpenAI's growth, they may question that future revenue. The $50 billion figure comes from a news report, and Oracle had not commented, per FinanceFeeds.
+
+WASI'S WISDOM
+Sniper, the tape did not wait for the jobs number, because one report about OpenAI hit the AI trade first, per Yahoo Finance and TipRanks. Big spending on chips and cloud rests on the belief that AI revenue keeps climbing. When that belief gets questioned, the suppliers can feel it first. Then 8:30 brings a second force, because jobs data can move rate expectations before the Fed decides next week. I let both hit the tape, then I make my level prove itself. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.
+Wasi Akin
+
+JOIN THE COMMUNITY
+Join our community and learn how to profit from the news. Book a call to get started.
+2,000+ students have learned with us. On the call, we show you your next step.
+Book a call: https://www.optionssnipersuniversity.com/book-call-now
+
+P.S. Not sure where to start? We will point you to your next step. Book your call here: https://www.optionssnipersuniversity.com/book-call-now
+
+Instagram: https://www.instagram.com/optionssnipersuniversity
+YouTube: https://www.youtube.com/channel/UCYdhQjWVViYLeouiSkUQpXQ
+
+Where we got this: Yahoo Finance, TipRanks, 24/7 Wall St, FinanceFeeds, TechCrunch, The Wall Street Journal as cited, and Webull.
+This is for learning only. It is not money advice. Trading options is risky and you can lose money.
+
+OPTIONS SNIPERS UNIVERSITY | @optionssnipersuniversity
+{{location.name}} · {{location.full_address}}
+You get this email because you signed up for our training. Unsubscribe: {{unsubscribe_link}}

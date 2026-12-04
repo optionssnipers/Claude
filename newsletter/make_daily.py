@@ -4,7 +4,7 @@
 Needs: npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono in /tmp/sc (done below if missing).
 Repo path: /home/claude/wall-street-awards. DATE_TAG below must be today's YYYY-MM-DD."""
 import os,subprocess
-DATE_TAG='2026-12-03'
+DATE_TAG='2026-12-04'
 if not os.path.exists('/tmp/sc/node_modules/@fontsource'):
     os.makedirs('/tmp/sc',exist_ok=True)
     subprocess.run('cd /tmp/sc && npm i playwright @fontsource/archivo-black @fontsource/outfit @fontsource/jetbrains-mono >/dev/null 2>&1',shell=True)
@@ -22,15 +22,15 @@ def f(fam,path,w):
     b=base64.b64encode(open(d+path,'rb').read()).decode()
     return f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2');}}"
 fonts='<style>'+f('Archivo Black','archivo-black/files/archivo-black-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-400-normal.woff2',400)+f('Outfit','outfit/files/outfit-latin-700-normal.woff2',700)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2',400)+f('JetBrains Mono','jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2',700)+'</style>'
-v={'SUBJ':'Salesforce sinks as futures slip','PRE':'Snowflake jumps, Huang heads to the Senate, and jobs data is on deck.','DATE':'THU DEC 3, 2026','ALT':'Salesforce sinks about 10% as futures slip',
-'HEADLINE':f'Salesforce {G}sinks about 10%</span> early as stock futures slip.',
-'NEWS':'Salesforce was down about 10% premarket early today, per Reuters and Benzinga. Its fourth-quarter revenue forecast came in below estimates, per both. Snowflake was up about 8% after its own report, per Reuters and Benzinga. Dow futures were down about 0.5%, per Reuters and TipRanks, and S&amp;P 500 futures were also lower. Nvidia slipped premarket ahead of CEO Jensen Huang\'s Senate testimony, per Reuters and TECHi. On Wednesday, the Dow rose about 0.6% while the Nasdaq fell about 0.5%, per Benzinga and Finwire.',
-'T1':('SALESFORCE PRE','-10%',RED),'T2':('SNOWFLAKE PRE','+8%',GREEN),'T3':('DOW FUT','-0.5%',RED),
-'NUMNOTE':'Early premarket readings, per Reuters, Benzinga and TipRanks. Near 7 AM ET, Webull quotes showed Salesforce down about 9% and Snowflake up about 6%. These can change by the bell.',
-'BUL':['Watch the data. Weekly jobless claims are due at 8:30 AM ET and ISM services at 10:00 AM ET, per TipRanks and Benzinga. The November jobs report follows Friday, with about 90,000 jobs expected, per StockTitan and Schwab.','Watch Nvidia at 10:00 AM ET. Huang is due before the Senate Banking Committee, per TECHi and Oninvest. Let the stock react before you judge the headlines.'],
-'QA':[('What are traders pricing for the Fed next week?','A quarter-point rate hike is largely priced in, per Reuters. TipRanks put the CME FedWatch odds at 91.5% for the December 8 to 9 meeting. The 10-year Treasury yield was above 5%, per TipRanks and Benzinga. Odds and yields can move fast.')],
-'MIDBTN':'BOOK A CALL','NOTE':'Sniper, Salesforce beat estimates last quarter and still sold off early today, per Benzinga. The tape tends to price what comes next, and the outlook came in light. Snowflake raised its outlook and caught a bid, per Investing.com. With the 10-year above 5%, traders may have less patience for a soft forecast. I read the guidance first, then I make my level prove itself after the open. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
-'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'Reuters, Benzinga, TipRanks, TECHi, Oninvest, Finwire, StockTitan, Schwab, Investing.com and Webull'}
+v={'SUBJ':'OpenAI report rattles AI stocks','PRE':'Nvidia and Oracle slid premarket, with jobs data due at 8:30 AM ET.','DATE':'FRI DEC 4, 2026','ALT':'OpenAI revenue report hits AI stocks before jobs data',
+'HEADLINE':f'OpenAI report {G}hits AI stocks</span> before jobs data.',
+'NEWS':'AI stocks slid premarket early today, per Yahoo Finance and 24/7 Wall St. The Wall Street Journal reported late Thursday that OpenAI\'s annualized revenue was about $50 billion at the end of November, per Yahoo Finance and TipRanks. That was nearly 20% below an internal fourth-quarter target, per the report. Nvidia was down more than 3%, per Yahoo Finance and 24/7 Wall St. Oracle was down more than 4%, per 24/7 Wall St and FinanceFeeds. Nasdaq 100 futures were down about 2%, per TipRanks and Yahoo Finance.',
+'T1':('NVIDIA PRE','-3%+',RED),'T2':('ORACLE PRE','-4%+',RED),'T3':('NASDAQ FUT','-2%',RED),
+'NUMNOTE':'Early premarket readings, per Yahoo Finance, 24/7 Wall St, FinanceFeeds and TipRanks. Near 7 AM ET, Webull quotes showed Nvidia down about 4% and Oracle down about 7%. These can change by the bell.',
+'BUL':['Watch the jobs report at 8:30 AM ET. Estimates run from about 86,000 to 90,000 new jobs, with unemployment seen at 4.1%, per TipRanks and Yahoo Finance. Judge the reaction, not just the headline number.','Watch Nvidia and Oracle after the 9:30 AM ET open. See whether the early lows hold or break before you judge the move. A premarket price can change fast.'],
+'QA':[('Why is Oracle in the crosshairs?','Oracle has a reported computing deal with OpenAI worth about $300 billion, per TechCrunch and 24/7 Wall St, both citing reporting on the deal. If traders doubt OpenAI\'s growth, they may question that future revenue. The $50 billion figure comes from a news report, and Oracle had not commented, per FinanceFeeds.')],
+'MIDBTN':'BOOK A CALL','NOTE':'Sniper, the tape did not wait for the jobs number, because one report about OpenAI hit the AI trade first, per Yahoo Finance and TipRanks. Big spending on chips and cloud rests on the belief that AI revenue keeps climbing. When that belief gets questioned, the suppliers can feel it first. Then 8:30 brings a second force, because jobs data can move rate expectations before the Fed decides next week. I let both hit the tape, then I make my level prove itself. Problem solvers do not panic. They pivot. Hit reply and tell me what you are watching.',
+'CTATEXT':'Join our community and learn how to profit from the news. Book a call to get started.','TRUST':'2,000+ students have learned with us. On the call, we show you your next step.','CTABTN':'BOOK A CALL','CTAURL':'https://www.optionssnipersuniversity.com/book-call-now','PS':'Not sure where to start? We will point you to your next step.','PSLINK':'Book your call here.','SRC':'Yahoo Finance, TipRanks, 24/7 Wall St, FinanceFeeds, TechCrunch, The Wall Street Journal as cited, and Webull'}
 logo='https://raw.githubusercontent.com/optionssnipers/wall-street-awards/main/newsletter/osu-logo.png'
 open(f'/mnt/user-data/outputs/newsletter-{DATE_TAG}.html','w').write(page(v,logo,'',fonts='',ICON=''))
 open('/tmp/nl/render.html','w').write(page(v,'/home/claude/wall-street-awards/newsletter/osu-logo.png','',fonts=fonts,ICON=''))
@@ -38,7 +38,7 @@ t=open('/home/claude/wall-street-awards/newsletter/email-plain-text.txt').read()
 t=t.replace('[[T3_NAME]] [[T3_MOVE]]','[[T3_NAME]] [[T3_MOVE]]\n'+v['NUMNOTE'])
 rep={'[[DATE]]':v['DATE'],'[[HEADLINE]]':re.sub('<[^>]+>','',v['HEADLINE']).replace('&amp;','&'),
 '[[One sentence per line.]]':v['NEWS'].replace('. ','.\n'),
-'[[T1_NAME]] [[T1_MOVE]]':'SALESFORCE PRE -10%','[[T2_NAME]] [[T2_MOVE]]':'SNOWFLAKE PRE +8%','[[T3_NAME]] [[T3_MOVE]]':'DOW FUT -0.5%',
+'[[T1_NAME]] [[T1_MOVE]]':'NVIDIA PRE -3%+','[[T2_NAME]] [[T2_MOVE]]':'ORACLE PRE -4%+','[[T3_NAME]] [[T3_MOVE]]':'NASDAQ FUT -2%',
 '[[MONEY_IDEA_1: level or event to watch, with a number]]':v['BUL'][0],'[[MONEY_IDEA_2: how a trader plays it]]':v['BUL'][1],
 '[[Q1]]':v['QA'][0][0],'[[A1]]':v['QA'][0][1],'[[WASI NOTE]] Hit reply and tell me what you are watching.':v['NOTE'],
 '[[BOOKING_LINK]]':v['CTAURL'],'[[SOURCES]]':v['SRC']}
