@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:RC;font-weight:500;src:url(fonts/rc500.woff2)}@font-face{font-family:RC;font-weight:700;src:url(fonts/rc700.woff2)}@font-face{font-family:RC;font-weight:900;src:url(fonts/rc900.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;overflow:hidden;font-family:RC;color:#fff;background:#06122b}
+#frame{position:relative;width:1080px;height:1350px;overflow:hidden}.story #frame{height:1920px}
+#bg{position:absolute;left:0;top:0;width:1080px;height:100%}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,12,32,.80),rgba(6,20,52,.74) 45%,rgba(3,9,24,.94))}
+#stage{position:absolute;left:0;right:0;top:0;height:1350px;display:flex;flex-direction:column}
+.story #stage{top:250px;height:1400px}
+.cap{display:none;position:absolute;left:0;right:0;z-index:2}.story .cap{display:flex}
+.capt{top:0;height:250px;background:linear-gradient(180deg,#02081a,#102a63);align-items:flex-end;justify-content:center;font:900 150px/.82 RC;letter-spacing:14px;color:rgba(255,255,255,.08);overflow:hidden}
+.capb{top:1650px;height:270px;background:linear-gradient(180deg,#081a43,#02081a);border-top:8px solid #c8102e;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:900 40px RC;color:rgba(245,200,66,.75)}.capb img{height:120px;opacity:.9}
+.top{height:112px;display:flex;align-items:stretch;justify-content:space-between;background:linear-gradient(180deg,#102a63,#081a43);border-bottom:4px solid #F5C842;flex:none}
+.bug{display:flex;align-items:center}.bug img{height:86px;margin:0 14px 0 26px}
+.bug .o{background:#c8102e;font:900 52px RC;padding:6px 14px}.bug .n{background:#fff;color:#081a43;font:900 52px RC;padding:6px 14px}
+.when{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding-right:28px;gap:6px}
+.live{background:#c8102e;font:900 28px RC;letter-spacing:2px;padding:3px 14px;display:flex;align-items:center;gap:9px}.live i{width:14px;height:14px;border-radius:50%;background:#fff}
+.dt{font:700 25px RC;letter-spacing:1px;color:#cfe0ff}
+.main{flex:1;min-height:0;padding:28px 36px;display:flex;flex-direction:column;gap:22px}
+.panel{background:rgba(5,14,38,.90);border:2px solid #2b4c93;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.ph{background:linear-gradient(90deg,#1a3f8f,#0d2459);font:900 30px RC;letter-spacing:2px;padding:12px 22px;display:flex;justify-content:space-between}
+.ph small{font:700 23px RC;color:#bcd2ff;letter-spacing:1px;align-self:center}
+.quote{display:flex;align-items:baseline;gap:22px;padding:16px 24px 0}.quote .p{font:900 112px RC;line-height:1}.quote .c{font:900 52px RC}.quote .l{font:700 24px RC;color:#9db6e8}
+.dn{color:#E63946}.up{color:#14D9A0}.nu{color:#fff}
+.chartwrap{flex:1;min-height:0;padding:6px 14px 12px}.chartwrap svg{width:100%;height:100%;display:block}
+.co{display:flex;align-items:center;gap:24px;padding:16px 24px;flex:none}
+.logo{width:104px;height:104px;border-radius:12px;background:#0052ff;display:flex;align-items:center;justify-content:center;flex:none}.logo svg{width:92px;height:92px;fill:#fff}
+.co .nm{font:900 42px RC}.co .tk{font:700 25px RC;color:#9db6e8}.co .r{margin-left:auto;text-align:right}.co .r .p{font:900 50px RC}.co .r .c{font:900 34px RC}
+.l3{flex:none}.tag{display:inline-block;background:#c8102e;font:900 38px RC;letter-spacing:3px;padding:9px 28px}
+.hbar{background:#fff;color:#07153a;font:900 74px/1.02 RC;padding:18px 36px 20px;text-transform:uppercase;border-left:18px solid #c8102e}
+.strap{background:linear-gradient(90deg,#12337d,#0a1f52);font:700 32px/1.2 RC;padding:16px 36px;border-bottom:4px solid #F5C842}
+.tick{flex:none;height:88px;display:flex;background:#030a1c;align-items:stretch;overflow:hidden;white-space:nowrap}
+.tick .k{background:#F5C842;color:#07153a;font:900 28px RC;display:flex;align-items:center;padding:0 12px;letter-spacing:1px;font-size:23px}
+.tick .it{display:flex;align-items:center;gap:9px;padding:0 11px;border-right:2px solid #24407c;font:900 25px RC;flex:1;justify-content:center;gap:6px}.tick .it span{font-size:22px}
+.foot{flex:none;height:44px;background:#081a43;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font:500 20px RC;color:#a9bfea}
+h1{font:900 66px/1.04 RC;text-transform:uppercase}
+.tiles{display:flex;gap:16px}.tile{flex:1;padding:18px 10px;text-align:center;border-top:8px solid #E63946}.tile .v{font:900 74px RC;line-height:1}.tile .t{font:900 30px RC;margin-top:8px}.tile .s{font:700 21px RC;color:#9db6e8}
+.row{display:flex;gap:22px;padding:17px 24px;border-top:2px solid #1d3770;align-items:center}.row .w{flex:none;width:176px;font:900 27px/1.1 RC;color:#F5C842}.row .x{font:500 32px/1.22 RC}
+.card{display:flex;flex-direction:column}.card .b{font:500 48px/1.25 RC;padding:26px 30px}
+.q{font:900 47px/1.1 RC;padding:22px 28px 0;color:#F5C842}.a{font:500 41px/1.24 RC;padding:9px 28px 20px}
+.story .main{gap:28px}.story .card .b{padding:34px 30px}.story .row{padding:28px 24px}.story .q{padding-top:30px}.story .a{padding-bottom:34px}
+.cta{display:flex;gap:18px}.cta div{flex:1;text-align:center;padding:42px 0;font:900 56px RC;border-bottom:8px solid #F5C842}
+.center{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.fill{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;min-height:0}
+</style></head><body><div id="frame"><svg id="bg" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice"></svg><div id="shade"></div><div id="stage"></div><div class="cap capt">OSU NEWS</div><div class="cap capb"><img src="logos/OSU.png">@optionssnipersuniversity</div></div>
+<script src="data.js"></script><script>window.BG=D.bg</script><script src="bgscene.js"></script>
+<script>
+const Q=new URLSearchParams(location.search),n=+Q.get('s')||1;if(Q.get('f')==='story')document.body.classList.add('story');
+const cls=v=>String(v).trim().startsWith('-')?'dn':String(v).trim().startsWith('+')?'up':'nu';
+const arrow=v=>cls(v)==='dn'?'&#9660; ':cls(v)==='up'?'&#9650; ':'';
+const chg=v=>`<span class="${cls(v)}">${arrow(v)}${v}</span>`;
+const hdr=`<div class="top"><div class="bug"><img src="logos/OSU.png"><span class="o">OSU</span><span class="n">NEWS</span></div><div class="when"><div class="live"><i></i>MARKET ALERT</div><div class="dt">${D.date} &middot; ${D.asof}</div></div></div>`;
+const tick=`<div class="tick"><div class="k">MARKETS</div>${D.ticker.map(t=>`<div class="it">${t[0]} <b>${t[1]}</b> ${chg(t[2])}</div>`).join('')}</div>`;
+const foot=`<div class="foot"><span>Educational content only. Not financial advice.</span><span>${D.source}</span></div>`;
+const l3=(tag,h,s)=>`<div class="l3"><div class="tag">${tag}</div><div class="hbar">${h}</div>${s?`<div class="strap">${s}</div>`:''}</div>`;
+function chart(w,h){const p=D.chart.points,min=Math.min(...p),max=Math.max(...p),lo=Math.floor(min/2000)*2000,hi=Math.ceil(max/2000)*2000,R=108,B=34,
+X=i=>6+i*(w-R-18)/(p.length-1),Y=v=>10+(hi-v)*(h-B-20)/(hi-lo);let s='';
+for(let v=lo;v<=hi;v+=(hi-lo)/4)s+=`<line x1="0" x2="${w-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#2b4c93" stroke-width="1.5" stroke-dasharray="4 6"/><text x="${w-R+12}" y="${Y(v)+8}" fill="#9db6e8" font="700 22px RC" style="font:700 23px RC">$${(v/1000).toFixed(1)}K</text>`;
+const line=p.map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join('');
+s+=`<path d="${line}L${X(p.length-1)} ${h-B}L${X(0)} ${h-B}Z" fill="#E63946" opacity=".22"/><path d="${line}" fill="none" stroke="#E63946" stroke-width="6" stroke-linejoin="round"/><circle cx="${X(p.length-1)}" cy="${Y(p[p.length-1])}" r="11" fill="#fff" stroke="#E63946" stroke-width="5"/>`;
+D.chart.x.forEach(([i,t])=>s+=`<text x="${X(i)}" y="${h-6}" fill="#9db6e8" text-anchor="${i===0?'start':i===p.length-1?'end':'middle'}" style="font:700 22px RC">${t}</text>`);return s}
+let body='';
+if(n===1){const c=D.company,q=D.quote;body=`<div class="main" style="padding-bottom:20px"><div class="panel" style="flex:1;min-height:0;display:flex;flex-direction:column"><div class="ph">${q.name}<small>${D.chart.label}</small></div><div class="quote"><div class="p">${q.price}</div><div><div class="c">${chg(q.chg)}</div><div class="l">${q.label}</div></div></div><div class="chartwrap" id="cw"></div></div>
+<div class="panel co"><div class="logo">${c.logo}</div><div><div class="nm">${c.name}</div><div class="tk">${c.sym}</div></div><div class="r"><div class="p">${c.price} <span class="c">${chg(c.chg)}</span></div><div class="tk">${c.label}</div></div></div></div>${l3(D.cover.tag,D.cover.h,D.cover.strap)}`}
+if(n===2){const w=D.happened;body=`${'<div style="height:26px;flex:none"></div>'}${l3('WHAT HAPPENED',w.h,'')}<div class="main"><div class="fill"><div class="tiles">${w.tiles.map(t=>`<div class="panel tile"><div class="v ${cls(t[1])}">${t[1]}</div><div class="t">${t[0]}</div><div class="s">${t[2]}</div></div>`).join('')}</div><div class="panel"><div class="ph">TIMELINE</div>${w.timeline.map(r=>`<div class="row"><div class="w">${r[0]}</div><div class="x">${r[1]}</div></div>`).join('')}</div></div></div>`}
+if(n===3){const w=D.means;body=`<div style="height:26px;flex:none"></div>${l3('YOUR MONEY',w.h,'')}<div class="main"><div class="fill">${w.items.map(i=>`<div class="panel card"><div class="ph">${i[0]}</div><div class="b">${i[1]}</div></div>`).join('')}</div></div>`}
+if(n===4){const w=D.qa;body=`<div style="height:26px;flex:none"></div>${l3('VIEWER QUESTIONS',w.h,'')}<div class="main"><div class="fill">${w.items.map(i=>`<div class="panel"><div class="q">${i[0]}</div><div class="a">${i[1]}</div></div>`).join('')}</div></div>`}
+if(n===5){body=`<div class="main"><div class="center"><img src="logos/OSU.png" style="height:330px;align-self:center">${l3('STAY INFORMED','Market news that hits your wallet','Daily stock market news, broken down in plain English.')}<div class="cta"><div class="panel">LIKE</div><div class="panel">SHARE</div><div class="panel">SAVE</div></div><div style="text-align:center;font:900 48px RC;color:#F5C842">@optionssnipersuniversity</div></div></div>`}
+stage.innerHTML=hdr+body+tick+foot;
+document.fonts.ready.then(()=>{if(n===1){const e=document.getElementById('cw');const w=e.clientWidth-28,h=e.clientHeight-18;e.innerHTML=`<svg viewBox="0 0 ${w} ${h}">${chart(w,h)}</svg>`}window.done=true});
+</script></body></html>
