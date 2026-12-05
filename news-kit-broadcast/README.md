@@ -6,3 +6,6 @@ Setup: copy this folder to a work dir; `npm i playwright simple-icons` and symli
    Any OVERFLOW or page error printed means shorten text and re-render. Open every image before posting.
 Rules: OSU News branding only (never another network's name, logo or copied design). Positive green, negative red.
 Headline max 2 lines; timeline max 4 rows; 3 tiles, 3 money cards, 3 questions. No "follow" wording.
+Data keys: chart line color follows quote.chg (+ green, - red). Axis scales to any price; chart.prefix defaults to "$" (set "" for index points).
+company.color = logo box color; company.logo = inline SVG (simple-icons, <title> removed) or short text such as
+'<div style="font:900 34px RC">FED</div>' when no icon exists (never invent a logo). Tile colors follow the sign of the value.
