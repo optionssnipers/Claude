@@ -7,14 +7,14 @@
 #stage{position:absolute;left:0;right:0;top:0;height:1350px;display:flex;flex-direction:column}
 .story #stage{top:250px;height:1400px}
 .cap{display:none;position:absolute;left:0;right:0;z-index:2}.story .cap{display:flex}
-.capt{top:0;height:250px;background:linear-gradient(180deg,#02081a,#102a63);align-items:flex-end;justify-content:center;font:900 150px/.82 RC;letter-spacing:14px;color:rgba(255,255,255,.08);overflow:hidden}
+.capt{top:0;height:250px;background:linear-gradient(180deg,#02081a,#102a63);align-items:flex-end;justify-content:center;font:900 128px/.9 RC;letter-spacing:6px;white-space:nowrap;color:rgba(255,255,255,.08);overflow:hidden}
 .capb{top:1650px;height:270px;background:linear-gradient(180deg,#081a43,#02081a);border-top:8px solid #c8102e;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:900 40px RC;color:rgba(245,200,66,.75)}.capb img{height:120px;opacity:.9}
 .top{height:112px;display:flex;align-items:stretch;justify-content:space-between;background:linear-gradient(180deg,#102a63,#081a43);border-bottom:4px solid #F5C842;flex:none}
-.bug{display:flex;align-items:center}.bug img{height:86px;margin:0 14px 0 26px}
-.bug .o{background:#c8102e;font:900 52px RC;padding:6px 14px}.bug .n{background:#fff;color:#081a43;font:900 52px RC;padding:6px 14px}
-.when{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding-right:28px;gap:6px}
+.bug{display:flex;align-items:center}.bug img{height:86px;margin:0 12px 0 20px}
+.bug .o{background:#c8102e;font:900 44px RC;padding:8px 12px;white-space:nowrap}.bug .n{background:#fff;color:#081a43;font:900 44px RC;padding:8px 12px}
+.when{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding-right:20px;gap:6px}
 .live{background:#c8102e;font:900 28px RC;letter-spacing:2px;padding:3px 14px;display:flex;align-items:center;gap:9px}.live i{width:14px;height:14px;border-radius:50%;background:#fff}
-.dt{font:700 25px RC;letter-spacing:1px;color:#cfe0ff}
+.dt{white-space:nowrap;font:700 22px RC;letter-spacing:1px;color:#cfe0ff}
 .main{flex:1;min-height:0;padding:28px 36px;display:flex;flex-direction:column;gap:22px}
 .panel{background:rgba(5,14,38,.90);border:2px solid #2b4c93;box-shadow:0 14px 40px rgba(0,0,0,.45)}
 .ph{background:linear-gradient(90deg,#1a3f8f,#0d2459);font:900 30px RC;letter-spacing:2px;padding:12px 22px;display:flex;justify-content:space-between}
@@ -38,19 +38,23 @@ h1{font:900 66px/1.04 RC;text-transform:uppercase}
 .card{display:flex;flex-direction:column}.card .b{font:500 48px/1.25 RC;padding:26px 30px}
 .q{font:900 47px/1.1 RC;padding:22px 28px 0;color:#F5C842}.a{font:500 41px/1.24 RC;padding:9px 28px 20px}
 .story .main{gap:28px}.story .card .b{padding:34px 30px}.story .row{padding:28px 24px}.story .q{padding-top:30px}.story .a{padding-bottom:34px}
+.who{display:flex;gap:26px;align-items:center;padding:0 26px 0 0;overflow:hidden;flex:none}.face{width:290px;height:300px;overflow:hidden;position:relative;flex:none;background:linear-gradient(180deg,#1a3f8f,#0d2459)}.face img{position:absolute;width:470px;left:-102px;top:6px}
+.wn{font:900 52px RC;text-transform:uppercase}.wt{font:700 27px RC;color:#9db6e8;margin-bottom:14px}.say{font:900 38px/1.18 RC;color:#F5C842}
+.rule{padding:16px 28px 18px;border-left:12px solid #F5C842}.rh{font:900 37px RC;letter-spacing:1px;color:#F5C842}.rb{font:500 39px/1.22 RC;margin-top:4px}
+.story .rule{padding:26px 28px 28px}
 .cta{display:flex;gap:18px}.cta div{flex:1;text-align:center;padding:42px 0;font:900 56px RC;border-bottom:8px solid #F5C842}
 .center{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px}
 .fill{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;min-height:0}
-</style></head><body><div id="frame"><svg id="bg" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice"></svg><div id="shade"></div><div id="stage"></div><div class="cap capt">OSU NEWS</div><div class="cap capb"><img src="logos/OSU.png">@optionssnipersuniversity</div></div>
+</style></head><body><div id="frame"><svg id="bg" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid slice"></svg><div id="shade"></div><div id="stage"></div><div class="cap capt">SNIPERS NEWS</div><div class="cap capb"><img src="logos/OSU.png">@optionssnipersuniversity</div></div>
 <script src="data.js"></script><script>window.BG=D.bg</script><script src="bgscene.js"></script>
 <script>
 const Q=new URLSearchParams(location.search),n=+Q.get('s')||1;if(Q.get('f')==='story')document.body.classList.add('story');
 const cls=v=>String(v).trim().startsWith('-')?'dn':String(v).trim().startsWith('+')?'up':'nu';
 const arrow=v=>cls(v)==='dn'?'&#9660; ':cls(v)==='up'?'&#9650; ':'';
 const chg=v=>`<span class="${cls(v)}">${arrow(v)}${v}</span>`;
-const hdr=`<div class="top"><div class="bug"><img src="logos/OSU.png"><span class="o">OSU</span><span class="n">NEWS</span></div><div class="when"><div class="live"><i></i>MARKET ALERT</div><div class="dt">${D.date} &middot; ${D.asof}</div></div></div>`;
+const hdr=`<div class="top"><div class="bug"><img src="logos/OSU.png"><span class="o">OPTIONS SNIPERS</span><span class="n">NEWS</span></div><div class="when"><div class="live"><i></i>MARKET ALERT</div><div class="dt">${D.date} &middot; ${D.asof}</div></div></div>`;
 const tick=`<div class="tick"><div class="k">MARKETS</div>${D.ticker.map(t=>`<div class="it">${t[0]} <b>${t[1]}</b> ${chg(t[2])}</div>`).join('')}</div>`;
-const foot=`<div class="foot"><span>Educational content only. Not financial advice.</span><span>${D.source}</span></div>`;
+const foot=`<div class="foot"><span>This is for learning. It is not money advice.</span><span>${D.source}</span></div>`;
 const l3=(tag,h,s)=>`<div class="l3"><div class="tag">${tag}</div><div class="hbar">${h}</div>${s?`<div class="strap">${s}</div>`:''}</div>`;
 function chart(w,h){const p=D.chart.points,min=Math.min(...p),max=Math.max(...p),raw=(max-min||Math.abs(max)*.01||1)/4,mag=10**Math.floor(Math.log10(raw)),step=[1,2,2.5,5,10].map(m=>m*mag).find(v=>v>=raw),lo=Math.floor(min/step)*step,hi=lo+step*Math.max(1,Math.ceil((max-lo)/step-1e-9)),
 pre=D.chart.prefix??'$',K=hi>=10000,dec=K?(step%1000?(step%100?2:1):0):(step<1?2:step%1?1:0),fmt=v=>pre+(K?(v/1000).toFixed(dec)+'K':v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})),
@@ -64,9 +68,9 @@ let body='';
 if(n===1){const c=D.company,q=D.quote;body=`<div class="main" style="padding-bottom:20px"><div class="panel" style="flex:1;min-height:0;display:flex;flex-direction:column"><div class="ph">${q.name}<small>${D.chart.label}</small></div><div class="quote"><div class="p">${q.price}</div><div><div class="c">${chg(q.chg)}</div><div class="l">${q.label}</div></div></div><div class="chartwrap" id="cw"></div></div>
 <div class="panel co"><div class="logo" style="background:${c.color||'#1a3f8f'}">${c.logo}</div><div><div class="nm">${c.name}</div><div class="tk">${c.sym}</div></div><div class="r"><div class="p">${c.price} <span class="c">${chg(c.chg)}</span></div><div class="tk">${c.label}</div></div></div></div>${l3(D.cover.tag,D.cover.h,D.cover.strap)}`}
 if(n===2){const w=D.happened;body=`${'<div style="height:26px;flex:none"></div>'}${l3('WHAT HAPPENED',w.h,'')}<div class="main"><div class="fill"><div class="tiles">${w.tiles.map(t=>`<div class="panel tile ${cls(t[1])}"><div class="v ${cls(t[1])}">${t[1]}</div><div class="t">${t[0]}</div><div class="s">${t[2]}</div></div>`).join('')}</div><div class="panel"><div class="ph">TIMELINE</div>${w.timeline.map(r=>`<div class="row"><div class="w">${r[0]}</div><div class="x">${r[1]}</div></div>`).join('')}</div></div></div>`}
-if(n===3){const w=D.means;body=`<div style="height:26px;flex:none"></div>${l3('YOUR MONEY',w.h,'')}<div class="main"><div class="fill">${w.items.map(i=>`<div class="panel card"><div class="ph">${i[0]}</div><div class="b">${i[1]}</div></div>`).join('')}</div></div>`}
-if(n===4){const w=D.qa;body=`<div style="height:26px;flex:none"></div>${l3('VIEWER QUESTIONS',w.h,'')}<div class="main"><div class="fill">${w.items.map(i=>`<div class="panel"><div class="q">${i[0]}</div><div class="a">${i[1]}</div></div>`).join('')}</div></div>`}
-if(n===5){body=`<div class="main"><div class="center"><img src="logos/OSU.png" style="height:330px;align-self:center">${l3('STAY INFORMED','Market news that hits your wallet','Daily stock market news, broken down in plain English.')}<div class="cta"><div class="panel">LIKE</div><div class="panel">SHARE</div><div class="panel">SAVE</div></div><div style="text-align:center;font:900 48px RC;color:#F5C842">@optionssnipersuniversity</div></div></div>`}
+if(n===3){const w=D.take;body=`<div style="height:26px;flex:none"></div>${l3("WASI'S WISDOM",w.h,'')}<div class="main"><div class="fill"><div class="panel who"><div class="face"><img src="logos/wasi.png"></div><div><div class="wn">${w.name}</div><div class="wt">${w.title}</div><div class="say">${w.say}</div></div></div>${w.items.map(i=>`<div class="panel rule"><div class="rh">${i[0]}</div><div class="rb">${i[1]}</div></div>`).join('')}</div></div>`}
+if(n===4){const w=D.qa;body=`<div style="height:26px;flex:none"></div>${l3('YOUR QUESTIONS',w.h,'')}<div class="main"><div class="fill">${w.items.map(i=>`<div class="panel"><div class="q">${i[0]}</div><div class="a">${i[1]}</div></div>`).join('')}</div></div>`}
+if(n===5){body=`<div class="main"><div class="center"><img src="logos/OSU.png" style="height:440px;align-self:center"><div class="hbar" style="text-align:center;font-size:104px;border-left:0;border-bottom:16px solid #c8102e;padding:44px 20px">Follow for more</div><div style="text-align:center;font:900 52px RC;color:#F5C842">@optionssnipersuniversity</div></div></div>`}
 stage.innerHTML=hdr+body+tick+foot;
 document.fonts.ready.then(()=>{if(n===1){const e=document.getElementById('cw');const w=e.clientWidth-28,h=e.clientHeight-18;e.innerHTML=`<svg viewBox="0 0 ${w} ${h}">${chart(w,h)}</svg>`}window.done=true});
 </script></body></html>
