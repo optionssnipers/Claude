@@ -54,3 +54,4 @@
 2026-12-04-am|style=2|pal=1|el=racks|side=R|seed=40530327|hue=65|flip=true|bright=2.1|engine
 2026-12-04-close|style=3|pal=4|el=chip|side=L|seed=40530330|hue=235|flip=false|bright=1.9|engine
 2026-12-04-pm|style=7|pal=5|el=bank|side=R|seed=40530328|hue=340|flip=true|bright=2.2|engine
+2026-12-05-am|style=1|pal=7|el=coin|side=L|seed=40530329|hue=320|flip=false|bright=2.2|engine
