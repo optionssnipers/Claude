@@ -10,3 +10,6 @@ Data keys: chart line color follows quote.chg (+ green, - red). Axis scales to a
 company.color = logo box color; company.logo = inline SVG (simple-icons, <title> removed) or short text such as
 '<div style="font:900 34px RC">FED</div>' when no icon exists (never invent a logo). Tile colors follow the sign of the value.
 Slide 3 data key is "take" {h, name, title, say, items:[[rule, one line]]}; his photo is logos/wasi.png.
+Photo of Wasi (new one each post): pick a clear head-and-shoulders cutout from the Drive folder "Wasi Akin - Thumbnail Cutouts (Transparent PNG)" (id 1oV3Ces8cN_8IJqOUoLhUtK3pmIl15SJg) that is NOT in stories/photo-ledger.txt (last 15 posts). Skip previews, tiny faces and shots with animals or props.
+Download it, run `python3 prep_photo.py <cutout.png>` (writes logos/wasi.png), open slide 3 to confirm his face shows well, and add a line "<date>-<slot>|<Drive file id>|<file name>" to stories/photo-ledger.txt.
+
