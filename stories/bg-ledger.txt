@@ -66,3 +66,4 @@
 2026-12-16-close|style=4|pal=4|el=chip|side=R|seed=40530354|hue=75|flip=false|bright=2.3|engine
 2026-12-18-close|style=2|pal=6|el=bars|side=L|seed=40530358|hue=238|flip=true|bright=2.2|engine
 2026-12-21-close|style=7|pal=3|el=car|side=L|seed=40530364|hue=120|flip=false|engine
+2026-12-24-close|style=5|pal=7|el=bars|side=R|seed=40530370|hue=331|flip=true|bright=1.5|engine
