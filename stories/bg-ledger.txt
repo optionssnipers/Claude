@@ -68,3 +68,4 @@
 2026-12-21-close|style=7|pal=3|el=car|side=L|seed=40530364|hue=120|flip=false|engine
 2026-12-24-close|style=5|pal=7|el=bars|side=R|seed=40530370|hue=331|flip=true|bright=1.5|engine
 2026-12-28-close|style=4|pal=2|el=chip|side=L|seed=40530380|hue=300|flip=false|bright=2.3|engine
+2026-12-30-close|style=1|pal=4|el=bars|side=R|seed=40530382|hue=185|flip=true|bright=1.6|engine
